@@ -1,8 +1,8 @@
 class Conduit < Formula
   desc "TUI for monitoring Bitbucket Cloud pipelines"
   homepage "https://github.com/lancodev/conduit"
-  url "https://github.com/lancodev/conduit/archive/refs/tags/v0.2.0.tar.gz"
-  sha256 "05a3cf415087c9a1ae70e66be577bd8d2447569dfb010cf4f943cd2b91e5df78"
+  url "https://github.com/lancodev/conduit/archive/refs/tags/v0.3.0.tar.gz"
+  sha256 "ba11ee9c90543df0b4b431de06c85fb65b9ecdcbd91de2719306ee9d38e25886"
   depends_on "go" => :build
 
   def install
